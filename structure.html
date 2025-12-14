@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Book Library</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-book"></i> My Book Library</h1>
+            <p>Organize, search, and track your personal collection</p>
+        </header>
+
+        <!-- Add Book Form -->
+        <section class="form-section">
+            <h2><i class="fas fa-plus"></i> Add Book</h2>
+            <form id="bookForm">
+                <input type="text" id="title" placeholder="Book Title" required>
+                <input type="text" id="author" placeholder="Author" required>
+                <select id="genre">
+                    <option value="">Select Genre</option>
+                    <option value="Fiction">Fiction</option>
+                    <option value="Programming">Programming</option>
+                    <option value="Self-Help">Self-Help</option>
+                    <option value="Science">Science</option>
+                </select>
+                <button type="submit"><i class="fas fa-save"></i> Add Book</button>
+            </form>
+        </section>
+
+        <!-- Search & Filter -->
+        <section class="search-section">
+            <input type="text" id="searchInput" placeholder="🔍 Search books by title, author or genre...">
+            <div class="stats">
+                <span id="totalBooks">0</span> books |
+                <span id="borrowedBooks">0</span> borrowed
+            </div>
+        </section>
+
+        <!-- Books Grid -->
+        <section class="books-grid" id="booksGrid">
+            <p>No books yet. Add your first book!</p>
+        </section>
+
+        <!-- Borrowing History -->
+        <!-- Borrowing History -->
+        <section class="history-section">
+            <div class="section-header">
+                <h2><i class="fas fa-history"></i> Borrowing History</h2>
+                <button id="clearHistoryBtn" class="clear-btn" title="Clear all history">
+                    <i class="fas fa-trash"></i> Clear History
+                </button>
+            </div>
+            <div id="historyList"></div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
